@@ -16,3 +16,5 @@
 # Usage
 ## Set python version for local directory
 `pyenv local 3.8.8`
+## Sync the version used by Poetry with the one by Pyenv
+`poetry config virtualenvs.prefer-active-python true`
