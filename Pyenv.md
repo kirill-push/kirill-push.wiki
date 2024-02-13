@@ -12,7 +12,7 @@ Run these commands:
 
 `echo 'eval "$(pyenv init -)"' >> ~/.bashrc`
 
-## Restart the Shell in Ubuntu
+## Restart Shell
 
 `exec $SHELL`
 
