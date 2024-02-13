@@ -1,5 +1,6 @@
-## Install
+# Install poetry
 
+## Install
 `curl -sSL https://install.python-poetry.org | python3 -`
 
 ## Add to PATH
@@ -11,3 +12,7 @@
 ## Add dependencies from requirements.txt (skip comments)
 
 `poetry add $(sed 's/#.*//' requirements.txt)`
+
+# Usage
+## Set python version for local directory
+`pyenv local 3.8.8`
