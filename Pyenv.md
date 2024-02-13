@@ -1,1 +1,4 @@
-Will be soon
+## Install
+
+`curl https://pyenv.run | bash`
+
