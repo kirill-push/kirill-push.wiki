@@ -21,6 +21,8 @@
 
 `cat ~/id_servername.pub >> ~/.ssh/authorized_keys`<br>
 
+From this moment file `id_servername.pub` is not needed for connection.
+
 ### Move key to .ssh folder or delete it
 **Move**:`mv ~/id_servername.pub ~/.ssh/`<br>
 **Delete**: `rm ~/id_servername.pub`
