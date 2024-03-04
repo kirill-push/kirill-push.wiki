@@ -22,8 +22,8 @@
 `cat ~/id_servername.pub >> ~/.ssh/authorized_keys`<br>
 
 ### Move key to .ssh folder or delete it
-**Move**:`mv ~/id_rsa.pub ~/.ssh/`<br>
-**Delete**: `rm ~/id_rsa.pub`
+**Move**:`mv ~/id_servername.pub ~/.ssh/`<br>
+**Delete**: `rm ~/id_servername.pub`
 
 
 ## On local machine
