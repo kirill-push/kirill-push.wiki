@@ -3,7 +3,7 @@
 
 `ssh-keygen -t rsa`
 
-**Filename**: Choose file name (example: id_servername)
+**Filename**: Choose file name (example: id_servername)<br>
 **Password**: If you don't want to print password every time - then it should be empty
 
 ## Copy to server
