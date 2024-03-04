@@ -20,7 +20,11 @@
 ### Copy key to file
 
 `cat ~/id_servername.pub >> ~/.ssh/authorized_keys`<br>
-`mv ~/id_rsa.pub ~/.ssh/`
+
+### Move key to .ssh folder or delete it
+**Move**:`mv ~/id_rsa.pub ~/.ssh/`<br>
+**Delete**: `rm ~/id_rsa.pub`
+
 
 ## On local machine
 ### Add rsa key path to local ssh config:
