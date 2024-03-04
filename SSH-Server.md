@@ -1,0 +1,30 @@
+# Connections
+## Create RSA key
+
+`ssh-keygen -t rsa`
+
+**Filename**: Choose file name (example: id_servername)
+**Password**: If you don't want to print password every time - then it should be empty
+
+## Copy to server
+
+`scp ~/.ssh/id_servername.pub kirillpush@servername:`
+
+## On server
+
+### If there is no `.ssh` folder or `authorized_keys` file:
+
+`mkdir -p ~/.ssh`<br>
+`touch ~/.ssh/authorized_keys`
+
+### Copy key to file
+
+`cat ~/id_servername.pub >> ~/.ssh/authorized_keys`<br>
+`mv ~/id_rsa.pub ~/.ssh/`
+
+## On local machine
+### Add rsa key path to local ssh config:
+
+`IdentityFile ~/.ssh/id_servername`<br>
+`IdentitiesOnly yes`
+
